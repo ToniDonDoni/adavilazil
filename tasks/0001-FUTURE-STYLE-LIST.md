@@ -224,7 +224,6 @@ Candidates below are deliberately concise and **unverified**. Not all source loc
 - [ ] **FS-167** Robert Rauschenberg: Combines (1950s): painterly material collision and found images. Search: MOMA,MET.
 - [ ] **FS-168** Richard Hamilton: early Pop collages (1950s–1960s): cut-out consumer imagery and interior montage. Search: MOMA,VAM.
 - [ ] **FS-169** Eduardo Paolozzi: Bunk collages (1940s–1950s): pulp imagery layered with science fiction. Search: MOMA,VAM.
-- [ ] **FS-170** John Baldessari: dot-over-face works (1980s–1990s): found photographs and flat color disks. Search: MOMA,MET.
 - [ ] **FS-171** Jenny Holzer: Truisms street posters (1977–1980s): declarative text-as-environment. Search: MOMA,PH.
 
 ### Photography and cinema image language
