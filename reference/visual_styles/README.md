@@ -27,3 +27,6 @@ Create and update style references using the [style template](../../engineering/
 - [Arkhip Kuindzhi: Moonlit Night on the Dnieper](kuindzhi_moonlit_dnieper/)
 - [René Lalique: Dragonfly jewellery and translucent enamel](lalique_dragonfly_jewellery/)
 - [Yuri Norstein: Hedgehog in the Fog and multiplane depth](norstein_hedgehog_fog/)
+
+- [Andy Warhol: Serial screenprinted portraits](warhol_serial_portraits/)
+- [John Baldessari: Color discs over faces](baldessari_dot_portraits/)
