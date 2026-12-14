@@ -1,5 +1,9 @@
 # One View
 
+[Second edition — source and build instructions](second_edition/README.md)
+
+## First edition
+
 [Watch the 30-second film](one-view.mp4) · [Specification](SPEC-010-ONE-VIEW.md) · [Art direction](STYLE-ANALYSIS.md) · [Brief](BRIEF.md) · [Art review](ART-REVIEW.md) · [Verification](SPEC-010-ONE-VIEW-VERIFICATION-v1.md)
 
 Why would someone be sad about a million views? Four fictional creators check their own posts. The film is in Russian. The soundtrack is instrumental and all dialogue is on screen.
