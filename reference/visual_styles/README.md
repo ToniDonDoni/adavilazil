@@ -21,6 +21,7 @@
 
 - [Gustave Dore: Dante Engraving and the Sublime](dore_dante_engraving/)
 - [Karl Sims: Panspermia and Procedural Life](sims_panspermia_procedural_life/)
+- [Norman McLaren: Direct Film and Intermittent Animation](mclaren_direct_film/)
 
 Create and update style references using the [style template](../../engineering/STYLE-TEMPLATE.md).
 
