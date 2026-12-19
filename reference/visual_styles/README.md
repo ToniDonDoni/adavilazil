@@ -18,6 +18,7 @@
 - [Piranesi's Carceri architectural etching](piranesi_carceri/)
 - [Ogata Korin's Irises screen painting](korin_irises/)
 - [Georg Nees's Schotter generative graphics](nees_schotter/)
+- [László Moholy-Nagy: Light Prop for an Electric Stage](moholy_nagy_light_prop/)
 
 - [Gustave Dore: Dante Engraving and the Sublime](dore_dante_engraving/)
 - [Karl Sims: Panspermia and Procedural Life](sims_panspermia_procedural_life/)
