@@ -20,6 +20,7 @@
 - [Georg Nees's Schotter generative graphics](nees_schotter/)
 
 - [Gustave Dore: Dante Engraving and the Sublime](dore_dante_engraving/)
+- [William Kentridge: Charcoal Erasure](kentridge_charcoal_erasure/)
 - [Karl Sims: Panspermia and Procedural Life](sims_panspermia_procedural_life/)
 
 Create and update style references using the [style template](../../engineering/STYLE-TEMPLATE.md).
