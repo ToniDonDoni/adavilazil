@@ -13,6 +13,8 @@
 - [Saul Leiter: Early Color](leiter_early_color/)
 
 - [Hiroshige's One Hundred Famous Views of Edo](hiroshige_edo_views/)
+- [Kawase Hasui: Night and rain shin-hanga prints](kawase_hasui_night_prints/)
+- [Georges de La Tour: Candlelight interiors](georges_de_la_tour_candlelight/)
 - [Henryk Tomaszewski's Polish film posters](tomaszewski_film_posters/)
 
 - [Piranesi's Carceri architectural etching](piranesi_carceri/)
