@@ -30,3 +30,5 @@ Create and update style references using the [style template](../../engineering/
 
 - [Andy Warhol: Serial screenprinted portraits](warhol_serial_portraits/)
 - [John Baldessari: Color discs over faces](baldessari_dot_portraits/)
+- [Charley Harper: Geometric wildlife illustrations](charley_harper_geometric_wildlife/)
+- [Gustav Klimt: Gold ornament and mosaic flattening](gustav_klimt_gold_ornament/)
